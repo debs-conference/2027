@@ -5,261 +5,238 @@
 <html lang="en">
 
 <head>
-    <title>CALL FOR CHALLENGES</title>
+    <title>CALL FOR GRAND CHALLENGE SOLUTIONS</title>
     {% include head-tags.html %}
 </head>
 
 <body>
-
     {% include header.html %}
-    {% include slider-regular-page.html title="CALL FOR CHALLENGES" %}
+    {% include slider-regular-page.html title="CALL FOR GRAND CHALLENGE SOLUTIONS" %}
 
     <section id="teaser-call-for-grand-challenge-solutions">
         <div class="container">
             <div class="row">
                 <div class="col-md-8 col-sm-12">
                     <div class="block">
-                        <div>
-                          <h1>DEBS 2027: Call for Challenges</h1>
-                          TBC
-                          <!-- <p>
-                                Since 2011, the DEBS Grand Challenge has
-                                anchored the community’s benchmarking culture
-                                with yearly, data-backed problems. The Challenge
-                                has spanned multiple domains, including social
-                                games, manufacturing equipment, soccer
-                                monitoring, smart homes, taxi trips, social
-                                networks, RDF, maritime transportation with ML,
-                                LiDAR, NILM, AQI, market data, and HDD
-                                telemetry, while holding evaluation steady on
-                                correctness, throughput, and latency. Some
-                                challenges (e.g., the 2015 taxi trips) became de
-                                facto benchmarks, pushing stream processing
-                                beyond the DEBS limits.
-                          </p>
-                          <p>
-                            This year, we propose an alternative format: a “Call
-                            for Challenges” that invites companies and
-                            researchers to contribute well-specified, evaluable
-                            problems backed by representative datasets and
-                            well-defined evaluation criteria.
-                          </p>
-                          <p>
-                            Selected proposals will have the opportunity to
-                            become next year’s DEBS Grand Challenge, gaining
-                            visibility and attracting original solutions from
-                            experts in event and stream processing.
-                          </p>
-                           <h2>Why should a company participate? The pitch for
-                           your boss/CEO</h2>
-                            <ul style="list-style-type: disc; margin-left: 1.5em;">
-                              <li>
-                                <b>Strategic R&amp;D leverage:</b> turn a real
-                                backlog problem into a public benchmark; obtain
-                                diverse solution ideas without contracting
-                                multiple vendors.
-                              </li>
+                        <h1>DEBS 2027: Call for Grand Challenge Solutions</h1>
 
-                               <li><b>Technical hiring magnet:</b> attract and
-                               identify top candidates through leaderboard
-                               results, artifact reviews, and finalist
-                               Q&amp;A.</li>
+                        <p><img src="/img/bitcoin.jpg" alt="Bitcoin market chart on a screen" class="img-responsive" /></p>
 
-                              <li><b>Technology benchmarking:</b> receive an
-                              independent, apples-to-apples comparison of
-                              relevant methods on your data characteristics
-                              (skew, bursts, late events, drift).</li>
+                        <p>The DEBS Grand Challenge invites participants from academia and industry to develop efficient and scalable systems for a practical data processing problem. Participants explore a common dataset and workload, describe their approach, and evaluate it against a shared baseline. The challenge provides an opportunity to investigate new processing techniques and demonstrate their benefits through a working implementation and reproducible experiments.</p>
 
-                              <li><b>Standards influence:</b> shape evaluation
-                              metrics and harness features used by academia and
-                              industry in subsequent years.</li>
+                        <p>The 2027 Grand Challenge focuses on streaming analytics over Bitcoin transactions. Participants must track funds associated with Bitcoin addresses, identifiers specifying destinations for payments, and connections between these addresses while answering a stream of analytical requests. The challenge combines state updates and queries, creating opportunities to explore parallel processing, efficient indexing, and the coordination of updates and queries.</p>
 
-                              <li><b>Brand amplification:</b> selected
-                              challenges will be presented at DEBS and top
-                              proposals will be adopted as official DEBS Grand
-                              Challenge problems in the following year,
-                              potentially becoming long-term community
-                              benchmarks.</li>
-                            </ul>
+                        <h2>Topic: Streaming Analytics over Bitcoin Transactions</h2>
 
-                            <h2> What is needed</h2>
-                            <ul style="list-style-type: disc; margin-left: 1.5em;">
-                              <li><b>Problem statement:</b> domain, queries/tasks, KPIs, constraints, success criteria.</li>
-                              <li><b>Dataset and its spec:</b> schema, size, velocity, skew, nulls, anomalies,</li>
-                              <ul style="list-style-type: disc; margin-left: 2.5em;"><li><b>Operations:</b> access modality (files, API, enclave), reference hardware profile, allowed dependencies.</li></ul>
-                              <li><b>Evaluation criteria: </b></li>
-                              <ul style="list-style-type: disc; margin-left: 2.5em;"><li><b>Minimum:</b> correctness tests, metric definitions.</li></ul>
-                              <ul style="list-style-type: disc; margin-left: 2.5em;"><li><b>Good:</b> ground truth to test the accuracy of the results.</li></ul>
-                              <ul style="list-style-type: disc; margin-left: 2.5em;"><li><b>Ideal:</b> baseline solution to compare against.</li></ul>
-                              <li><b>Legal: </b>data license/DUA, IP expectations, publicity terms, export restrictions.</li>
-                            </ul>
+                        <p>Bitcoin records transactions in an ordered sequence of blocks, each grouping transactions. A transaction moves bitcoins by creating outputs: an output is an amount of bitcoins assigned to an address, which can later be spent by its owner. A subsequent transaction spends existing outputs in full and creates new ones. The outputs that have not yet been spent form the unspent transaction output set, or UTXO set. This set determines an address's balance and the age of its unspent outputs, measured in blocks since their creation. Transactions also define a graph in which addresses are vertices and directed edges record connections between them. Finally, since one owner typically controls many addresses, transactions reveal which addresses are likely to belong to the same owner, grouping them into entities, and how much value moves between entities.</p>
 
+                        <p>Participants will receive an initial UTXO snapshot and a single input stream in which subsequent transactions and requests are interleaved. Their solution must update its state as transactions arrive and answer each request using the state corresponding to the requested block. The workload includes seven request types, organized in two tracks. <strong>Track A</strong> covers addresses: address balance, the highest-balance addresses, the oldest unspent output of an address, its direct counterparties, and bounded reachability between two addresses. <strong>Track B</strong> covers entities: the entities that received or sent the most value from or to other entities over a recent window of blocks. Solutions must implement at least one track; implementing both is encouraged.</p>
 
-                            <h2>Submissions</h2>
+                        <p>The main engineering challenge is to support these different operations efficiently as the UTXO set, the graph, and the entities evolve. Participants may choose their own data structures, processing frameworks, and parallelization strategies, provided that their implementation preserves the specified results and ordering semantics.</p>
 
-                            <p>Participants are expected to
-                            submit a short paper (maximum 6 pages) describing
-                            the proposed challenge and the main technical
-                            difficulties it introduces
-                            <a href="https://cmt3.research.microsoft.com/DEBS2026/">
-                            https://cmt3.research.microsoft.com/DEBS2026</a>.
-                            The paper should clearly describe the datasets, the
-                            evaluation criteria, and the access modalities, and
-                            motivate the relevance of the proposal to the DEBS
-                            community.</p>
+                        <h2>Participation and Submission</h2>
 
-                            <h2>Review and selection criteria</h2>
-                          <p>Submitted papers will be reviewed by the DEBS Grand
-                            Challenge Program Committee. Each proposal will be
-                            evaluated based on the following criteria:</p>
+                        <p>Participation consists of registering, developing and evaluating a solution, and submitting a paper together with a repository.</p>
 
-                          <ul style="list-style-type: disc; margin-left: 1.5em;">
-                          <li>Originality and novelty of the proposed challenge,
-                            including its potential to stimulate new research
-                            directions and non-trivial solutions in event and
-                            stream processing.</li>
-                          <li>Relevance and alignment with the topics of the
-                            DEBS conference, and with the Grand Challenge
-                            tradition.</li>
-                          <li>Quality, representativeness, and availability of
-                            the dataset, including clarity of the data
-                            specification and feasibility of access for
-                            participants.</li>
-                          <li>Soundness and clarity of the evaluation
-                            methodology, including well-defined metrics,
-                            correctness criteria, and comparison procedures.</li>
-                          </ul>
+                        <p><strong>Registration is required to take part: only registered teams get access to the challenge repository and the datasets.</strong> Teams register by creating an initial submission in HotCRP (<a href="https://debs27-grandchallenge.hotcrp.com/">https://debs27-grandchallenge.hotcrp.com/</a>), until the registration deadline below. The initial submission only needs a title, which can be changed later, the list of authors, which cannot be changed, and the GitHub usernames of the team members who need access to the repository. The abstract and the paper are added to the same submission later, according to the important dates below. The challenge repository contains a simple sequential baseline, instructions, and the challenge utility, which delivers the input stream, checks the answers, and measures performance. Small datasets will support rapid development and correctness checks, with a larger dataset released for performance evaluation.</p>
 
-                            <p> Reviewers will assess both the scientific
-                            interest of the problem and its suitability as a
-                            benchmark-style challenge for the community.</p>
+                        <p>Participants may run experiments on hardware of their choice. The organizers will run each submitted solution on a reference machine, described below, to check correctness, evaluate the artifact, and validate the required performance comparisons. Its off-the-shelf configuration can be reproduced on physical or virtual machines. The submitted solution should therefore be able to run within that configuration. Authors may perform additional experiments using other setups.</p>
 
-                            <h2>Outcome of the Call for Challenges</h2>
-                            <p>This Call for Challenges directly feeds into the
-                            next edition of the DEBS Grand Challenge.</p>
-                            <p>Among the accepted submissions, one or more top
-                            proposals will be selected and used as official DEBS
-                            Grand Challenge problems for the subsequent
-                            year.</p>
-                            <p>Authors of the selected proposals will be invited
-                            to collaborate with the DEBS Grand Challenge
-                            organizers in finalizing the problem specification,
-                            datasets, and evaluation process, and may be
-                            involved in the assessment of submitted
-                            solutions.</p> -->
+                        <p>The final submission must include:</p>
 
-                             <!--  <h2>What is needed (submission package)</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li><b>Problem statement:</b> domain, queries/tasks, KPIs, constraints, success criteria.</li> -->
-                             <!--   <li><b>Dataset and its spec:</b> schema, size, velocity, skew, nulls, anomalies, -->
-                             <!--     <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--       <li><b>Operations:</b> access modality (files, API, enclave), reference hardware profile, allowed dependencies.</li> -->
-                             <!--     </ul> -->
-                             <!--   </li> -->
-                             <!--   <li><b>Evaluation Infrastructure:</b> -->
-                             <!--     <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--       <li>Minimum: correctness tests, metric definitions.</li> -->
-                             <!--       <li>Good: compute to run experiments</li> -->
-                             <!--       <li>Ideal -->
-                             <!--         <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--           <li><b>Baseline:</b> naive solution or expected magnitudes.</li> -->
-                             <!--           <li><b>Ground truth:</b> how to test the accuracy of the results</li> -->
-                             <!--         </ul> -->
-                             <!--       </li> -->
-                             <!--     </ul> -->
-                             <!--   </li> -->
-                             <!--   <li><b>Legal:</b> data license/DUA, IP expectations, publicity terms, export restrictions.</li> -->
-                             <!-- </ul> -->
+                        <ol class="nested-list">
 
-                             <!-- <h2>Intended date</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li><b>Lisbon 2026:</b> only for already prepared packages with legal clearance and a complete dry run.</li> -->
-                             <!--   <li><b>2027 (TBA):</b> recommended for new challenges to allow full intake, legal screening, and dry runs.</li> -->
-                             <!-- </ul> -->
+                            <li>A paper describing the solution, its main design choices, and its experimental evaluation, including the experimental results required below.</li>
 
-                             <!-- <h2>Timeline (challenge execution, relative)</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li><b>T0:</b> Call publication.</li> -->
-                             <!--   <li><b>T0+4 weeks:</b> Intent-to-submit (at  <a https://forms.gle/tXSavwNv4uVh7dSK7>https://forms.gle/tXSavwNv4uVh7dSK7</a>)</li> -->
-                             <!--   <li><b>T0+8 weeks:</b> Full proposals due.</li> -->
-                             <!--   <li><b>T0+10 weeks:</b> Technical review + harness dry-run on synthetic slice.</li> -->
-                             <!--   <li><b>T0+12 weeks:</b> Notifications; MoUs/DUAs executed.</li> -->
-                             <!-- </ul> -->
+                            <li>A repository containing the implementation and the materials needed to build it, and run it on the challenge inputs through the challenge utility, reproducing the required comparison with the baseline.</li>
 
+                        </ol>
 
-                             <!-- <h2>How is it done (governance and publication)</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li>Proposals evaluated by the DEBS Grand Challenge Committee.</li> -->
-                             <!--   <li>Accepted challenges are published on the YEAR.debs.org site with starter kit, rules, and metrics.</li> -->
-                             <!--   <li>For Lisbon 2026, the proposer must attend, support the evaluation, and confirm results within the proceedings deadlines.</li> -->
-                             <!--   <li>A challenge paper (encompassing all accepted challenges) is co-authored by the organisers.</li> -->
-                             <!--   <li>Every participant may submit a short paper to DEBS describing their approach (peer-reviewed).</li> -->
-                             <!-- </ul> -->
+                        <p>Submit the abstract and the paper through the team's HotCRP submission, together with the repository URL and a fixed commit or release identifying the submitted version. The repository must be accessible to the Grand Challenge Chairs and reviewers throughout evaluation.</p>
 
-                             <!-- <h2>Evaluation (fixed axes + optional)</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li><b>Correctness:</b> per-spec outputs; oracle tests; deterministic replays.</li> -->
-                             <!--   <li><b>Throughput:</b> sustained events/sec at ≥X correctness threshold.</li> -->
-                             <!--   <li><b>Latency:</b> p50/p95/p99 end-to-end; cold-start overhead; stability under backpressure.</li> -->
-                             <!--   <li><b>Optional secondary:</b> memory footprint, cost proxy, energy proxy.</li> -->
-                             <!-- </ul> -->
+                        <p>Papers must be submitted as PDF, formatted in the <a href="https://www.acm.org/publications/proceedings-template">ACM proceedings style</a> (two-column <code>sigconf</code>, 10 pt font), and be at most 6 pages including references. Review is not double-blind, so papers include the authors' names. Authors should focus on their contribution and evaluation. A detailed repetition of the challenge description is unnecessary.</p>
 
-                             <!-- <h2>Licensing/IP defaults</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li><b>Code:</b> Apache-2.0 for baselines and harness.</li> -->
-                             <!--   <li><b>Public datasets:</b> CC BY-NC 4.0 (or ODC-By for tabular) with a no re-identification clause.</li> -->
-                             <!--   <li><b>Branding:</b> mutual logo use with pre-approved copy; “DEBS Challenge Partner” designation.</li> -->
-                             <!-- </ul> -->
+                        <h2>Data and Processing Model</h2>
 
-                             <!-- <h2>Sponsorship/Prizes [optional]</h2> -->
-                             <!-- <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--   <li>In-kind or monetary prizes (hardware credits, cloud credits, cash).</li> -->
-                             <!--   <li>Awards: -->
-                             <!--     <ul style="list-style-type: disc; margin-left: 1.5em;"> -->
-                             <!--       <li>Overall Winner (spec-compliant best composite)</li> -->
-                             <!--       <li>Best Throughput</li> -->
-                             <!--       <li>Best Latency</li> -->
-                             <!--       <li>Stability Award</li> -->
-                             <!--       <li>Industry Impact</li> -->
-                             <!--     </ul> -->
-                             <!--   </li> -->
-                             <!--   <li>Benefits to participants: visibility on the leaderboard, talk slots for top teams, artifact badges.</li> -->
-                             <!-- </ul> -->
+                        <p>The following overview describes the data and processing model. The complete specification and baseline implementation in the challenge repository, shared with registered teams, provide the detailed formats and processing rules. The baseline implements both tracks. It is intentionally simple and sequential so that participants can follow its behavior and resolve questions about the expected results.</p>
 
+                        <p>The initial snapshot describes the live UTXOs at a starting block, <code>B0</code>. Each entry identifies an output by its transaction identifier and output position, together with its address, value in satoshis, and creation block. A satoshi is Bitcoin's smallest unit: one bitcoin equals 100,000,000 satoshis.</p>
 
+                        <p>Not every Bitcoin output has a conventional address. For example, some identify the recipient directly by a public key, a cryptographic identifier, instead of an address. These are still real transaction outputs holding bitcoins that can be spent later. For such outputs, the dataset supplies a replacement string in the <code>address</code> field. Treat this string exactly like any other address when tracking balances and connections; no interpretation of Bitcoin spending rules or verification of signatures is required.</p>
 
-                             <!-- <div>
-                            {% if site.data.chairs.grand_challenge_chairs %}
-                            <h1>Grand Challenge Co-Chairs</h1>
-                            <ul>
-                            {% for chair in site.data.chairs.grand_challenge_chairs %}
-                            <li>{{ chair.firstname }} {{ chair.lastname }}, {{ chair.institution }}</li>
-                            {% endfor %}
-                            </ul>
-                            {% endif %}
-                        </div> -->
-<!--
-                        <div>
-                            <h1>ACM Policies and Procedures</h1>
-                           <p>
-                               By submitting your article to an ACM Publication, you are hereby acknowledging that you
-                               and your co-authors are subject to all <a href="https://www.acm.org/publications/policies">ACM Publications Policies</a>,
-                               including <a href="https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects">ACM's
-                                   Publications Policy on Research Involving Human Participants and Subjects</a>. ACM will investigate alleged
-                               violations of this policy or any ACM Publications Policy and may result in a full retraction
-                               of your paper, in addition to other potential penalties, as per ACM Publications Policy.
-                           </p>
-                           <p>
-                               Regarding <a href="https://www.acm.org/publications/policies/new-acm-policy-on-authorship">ACM Policy on Authorship</a>,
-                               which also provides policies on the use of generative AI tools in preparing manuscripts, please check the
-                               <a href="https://www.acm.org/publications/policies/frequently-asked-questions">frequently asked questions</a> page.
-                           </p>
-                           <p class="justfy">
-                               Please ensure that you and your co-authors obtain <a href="https://authors.acm.org/author-resources/orcid-faqs">an ORCID ID</a>,
-                               so you can complete the publishing process for your accepted paper.
-                           </p>
-                       </div> -->
+                        <p>The input stream begins after <code>B0</code> and contains two kinds of tuples: transactions and requests. Each transaction identifies the outputs it spends and the outputs it creates. Spending removes an output in full from the UTXO set. Newly created spendable outputs are added to that set. The first transaction in each block is a coinbase transaction, which pays the miner newly created bitcoins and transaction fees. It creates outputs without spending existing ones. The organizers prepare these inputs, so participants can concentrate on processing the supplied representation.</p>
+
+                        <p>Each request carries a request identifier, an event time, a request type, and the parameters for that type. Event time is a Bitcoin block height, the block's position in the chain. The input stream is ordered by event time and, within a block, all its transactions precede its requests. Requests at block <code>h</code> must observe all transactions from block <code>h</code> and all preceding blocks. Requests sharing an event time must be answered in their order in the input stream. Each answer carries the corresponding request identifier, event time, type, and result. The input stream starts with a warm-up of at least three days of blocks with transactions only, so that entities can form before the first requests.</p>
+
+                        <p>The address graph starts empty and records connections observed in the transactions of the input stream. For each transaction, a directed edge connects every distinct input address to every distinct output address, excluding self-loops. Each edge records the number of distinct transactions establishing that connection and the most recent block containing one. Edges remain in the graph even if an address subsequently has no unspent outputs.</p>
+
+                        <p>An edge represents co-occurrence on the input and output sides of a transaction. It does not identify how much value moved between a particular pair of addresses. Coinbase transactions contribute no edges because they have no input addresses.</p>
+
+                        <p>Entities group addresses that are likely to belong to the same owner. At <code>B0</code> every address is its own entity, and entities are then merged by deterministic rules applied to the transactions of the input stream. The rules rely on three kinds of transactions and outputs:</p>
+
+                        <ul class="nested-list">
+
+                            <li>A <strong>coinbase</strong> transaction, as described above, has no inputs, so the rules never merge anything because of it.</li>
+
+                            <li>A <strong>CoinJoin</strong> is a transaction in which several users spend their own outputs together, to make payments harder to trace. Its inputs therefore do not share an owner. A transaction with at least two inputs and at least three outputs of exactly the same value is treated as a CoinJoin.</li>
+
+                            <li>A <strong>change</strong> output returns to the sender what is left of the outputs it spent, since outputs are always spent in full.</li>
+
+                        </ul>
+
+                        <p>Three rules merge entities:</p>
+
+                        <ol class="nested-list">
+
+                            <li><strong>Shared inputs.</strong> The input addresses of a transaction belong to the same entity, unless the transaction is a CoinJoin.</li>
+
+                            <li><strong>Round payment.</strong> In a transaction with exactly two outputs, to two different addresses, if exactly one output has a round value (a multiple of 0.0001 bitcoins, i.e. 10,000 satoshis), the other output is the change and its address joins the sender's entity.</li>
+
+                            <li><strong>Fresh change.</strong> If exactly one output of a transaction goes to an address never seen before, that address is likely the change. It joins the sender's entity if it receives no other output within the next 144 blocks (about one day).</li>
+
+                        </ol>
+
+                        <p>The specification gives the exact conditions of each rule. Entities only merge and never split. An entity is identified by its lexicographically smallest address. Entities are heuristic and do not necessarily correspond to real owners, but the rules make them exactly defined.</p>
+
+                        <p>A transaction moves value from the entity of its inputs to the entities of its outputs. Outputs that return to the sender's own entity are change and fees are not counted. When requests look back at past transactions, flows are attributed using the entities at the request's block: value that moved between two entities that have since merged counts as internal and is ignored.</p>
+
+                        <p>Registered teams get access to the datasets, and the challenge repository contains the complete specification of the input and output formats.</p>
+
+                        <h2>Required Queries</h2>
+
+                        <p>The seven request types are organized in two tracks. Solutions must implement at least one track, i.e. all the request types of that track, and return exact results according to the specification, including its tie-breaking rules. Implementing both tracks is encouraged. The input stream contains the requests of both tracks. A solution implementing one track does not answer any request of the other; at the end of the run, the challenge utility checks that the unanswered requests, if any, are exactly all the requests of one track, so that every request of the other track was answered. Unanswered requests do not count toward latency. A solution implementing only Track A therefore does not need to maintain entities, and one implementing only Track B does not need to maintain the address graph.</p>
+
+                        <h3>Track A: Address Queries</h3>
+
+                        <h4>1. Address Balance (<code>BALANCE</code>)</h4>
+
+                        <p>Given an address, return the total value of its currently unspent outputs, in satoshis, as of the requested block. Return zero if the address has no unspent outputs.</p>
+
+                        <h4>2. Highest Balances (<code>TOPK</code>)</h4>
+
+                        <p>Given <code>k</code>, return up to <code>k</code> addresses with the largest current balances, ordered by decreasing balance. Break ties by increasing address identifier. Addresses with zero balance are excluded.</p>
+
+                        <h4>3. Oldest Unspent Output (<code>OLDEST_UTXO</code>)</h4>
+
+                        <p>Given an address, identify its currently unspent output with the earliest creation block. Return the output identifier, value, creation block, and age in blocks at the request's event time. Break ties by transaction identifier and output position. Return null result fields when the address has no unspent outputs.</p>
+
+                        <h4>4. Direct Counterparties (<code>COUNTERPARTIES</code>)</h4>
+
+                        <p>Given an address, return its outgoing and incoming neighbors in the transaction graph. For each neighbor, report the number of transactions establishing the directed connection and the most recent block containing one. Each list is ordered by increasing neighbor address. An address without such connections has empty neighbor lists.</p>
+
+                        <h4>5. Bounded Connectivity (<code>CONNECTED</code>)</h4>
+
+                        <p>Given two addresses and a maximum number of hops, determine whether the graph contains a directed path from the first address to the second within that bound. If connected, return the shortest path and its length. When several shortest paths exist, return the lexicographically smallest address sequence. Otherwise, return a negative answer with null path and length fields.</p>
+
+                        <h3>Track B: Entity Flow Queries</h3>
+
+                        <h4>6. Top Inflow Entities (<code>TOP_INFLOW</code>)</h4>
+
+                        <p>Given <code>k</code> and a window of <code>w</code> blocks (at most 144, about one day), return up to <code>k</code> entities that received the most value from other entities in the last <code>w</code> blocks, up to and including the requested block, ordered by decreasing amount. Break ties by increasing entity identifier. Only entities with a positive amount are included, so the result can have fewer than <code>k</code> entities.</p>
+
+                        <h4>7. Top Outflow Entities (<code>TOP_OUTFLOW</code>)</h4>
+
+                        <p>Given <code>k</code> and a window of <code>w</code> blocks, return up to <code>k</code> entities that sent the most value to other entities in the last <code>w</code> blocks, with the same ordering and rules as <code>TOP_INFLOW</code>.</p>
+
+                        <h2>Repository and Artifact Requirements</h2>
+
+                        <p><strong>Acceptance requires the accompanying artifact to receive the ACM Artifacts Evaluated – Functional badge under the <a href="https://www.acm.org/publications/policies/artifact-review-and-badging-current">ACM Artifact Review and Badging policy, version 1.1</a>.</strong> The artifact must be documented, consistent with the paper, complete, and exercisable, with evidence supporting verification and validation.</p>
+
+                        <p>The repository must include the source code, an inventory of its contents, required dependencies, and instructions for building and running the solution. It must also provide the configuration used for the required comparison with the baseline, together with instructions for obtaining the required data.</p>
+
+                        <p>Provide a documented execution script that accepts the initial state and the input stream file as inputs, consumes the input stream through the challenge utility described below, and returns its answers to the utility in the specified output format. Evaluators must be able to supply different input files without modifying the implementation. The utility checks the answers and measures performance, so no further scripts are needed for correctness or measurements.</p>
+
+                        <p>The documentation must state the hardware and software requirements and explain any setup needed before execution. It must provide a configuration compatible with the published reference machine specifications, enabling the organizers to check correctness, evaluate the artifact for the Functional badge, and validate the required performance comparisons. Authors may provide additional configurations for experiments on other hardware. The submitted version must correspond to the implementation evaluated in the paper.</p>
+
+                        <h2>Performance Evaluation and Measurements</h2>
+
+                        <p>Authors can evaluate their solutions on their own compute infrastructure and must report the hardware, software, configurations, and experimental procedure used.</p>
+
+                        <p>The expected reference machine is a server with an Intel Xeon E5-2637 v4 CPU at 3.50 GHz (4 cores, 8 threads) and 64 GB of RAM, running Ubuntu Server, or a comparable one. The organizers will run the submitted solutions and the baseline on it under the same conditions, and both may use all its CPU cores. Authors must evaluate their solution and the baseline under the same experimental conditions on their own machine and report the comparison in the paper, based on the track(s) their solution implements. The organizers will repeat this comparison on the reference machine.</p>
+
+                        <p><strong>Required comparison.</strong> Authors run their solution and the baseline through the challenge utility on the full dataset, on the same machine and under the same conditions, and report in the paper the throughput and latency the utility measures for each track their solution implements, for both the solution and the baseline. The organizers repeat the same runs on the reference machine and check that their results are in line with those in the paper: absolute numbers will differ between machines, but the improvement over the baseline should be of the same order of magnitude. Large unexplained differences are discussed with the authors during the evaluation.</p>
+
+                        <h3>Challenge Utility</h3>
+
+                        <p>Solutions retrieve the input stream and return their answers through a utility provided by the organizers in the challenge repository. The utility runs as a separate process, so solutions can be written in any language. It delivers the tuples of the input stream, transactions and requests, in stream order, and receives the answer to each request. It also measures performance, so solutions need no measurement code of their own:</p>
+
+                        <ul class="nested-list">
+
+                            <li><strong>Throughput</strong> is the number of transactions the solution retrieves per second.</li>
+
+                            <li><strong>Latency</strong> of a request is the time from when the solution retrieves the request to when it returns the corresponding answer to the utility.</li>
+
+                        </ul>
+
+                        <p>Solutions decide how many tuples to retrieve before processing them. The utility lets a solution retrieve one tuple per call or a batch of consecutive tuples, up to a maximum batch size. Retrieving and processing one tuple at a time favors latency, while retrieving tuples in larger batches can increase throughput at the price of higher latency. Authors should discuss the tradeoff their design makes.</p>
+
+                        <p>The utility is used for the required comparison with the baseline, both in the authors' experiments and on the reference machine. The input files are also available to the authors, who are free to write their own injectors for additional experiments.</p>
+
+                        <p>The experiment starts when the solution retrieves the first input tuple, after it has loaded and indexed the supplied initial state, and ends when the solution has retrieved the last tuple and returned its last answer. At the end of each run, the utility reports, overall and for each track, the number of correct and missing answers, the throughput, and the latency statistics, and keeps the history of the runs. The required comparison with the baseline is based on these reports only.</p>
+
+                        <p>Beyond the required comparison, authors may include extra experiments of their own, such as scalability studies, that explain their design, its limitations, or additional contributions. These can use other machines, configurations, or inputs, and should describe them. The organizers run only the required comparison: they will not rerun these extra experiments, which are reviewed as part of the paper.</p>
+
+                        <h2>Streaming Requirements and Correctness</h2>
+
+                        <p>Solutions must process the input stream online, retrieving its tuples through the challenge utility. Preloading or pre-scanning the stream to accelerate processing, precomputing its answers, or relying on advance knowledge of its contents to fine-tune the system is prohibited. Authors may load and organize the supplied initial state as they choose.</p>
+
+                        <p>The initial state and the input stream are provided as files on the local disk of the machine running the solution; the utility loads the input stream from its file and delivers it to the solution from memory. No external messaging system, such as Kafka, is involved.</p>
+
+                        <p>The Grand Challenge Chairs will inspect the source code in the submitted repository to check compliance.</p>
+
+                        <p>The utility checks every answer against the expected answers, those of the baseline, which follow the challenge specification. The required implementation must return exact answers for every request type of the tracks it implements. Authors may investigate additional techniques, e.g., distributed execution or approximate processing, as extensions to this implementation, and evaluate their benefits and tradeoffs separately.</p>
+
+                        <h2>Review and Award</h2>
+
+                        <p>The Grand Challenge Committee will review the papers and artifacts, considering the technical contribution, experimental evidence, clarity, and reproducibility of each submission. Acceptance is conditional on successful paper review and receipt of the required Functional badge. A solution implementing one track is eligible for acceptance and inclusion in the conference proceedings on the same terms as one implementing both.</p>
+
+                        <p>The Grand Challenge Chairs, in collaboration with the reviewers, may confer a <strong>Best Solution Award</strong>. The decision will consider the overall contribution, including performance, originality, design insights, useful extensions, and whether the solution implements both tracks. Additional investigations of scalability, distributed execution, or accuracy/performance tradeoffs may inform this decision while the required solution remains exact.</p>
+
+                        <h2>Important Dates — Tentative</h2>
+
+                        <div class="table-responsive">
+                        <table class="table table-bordered table-hover">
+                        <thead class="bg-gray"><tr><th scope="col">Milestone</th><th scope="col">Preliminary timing</th></tr></thead>
+                        <tbody>
+
+                        <tr><td>Larger evaluation dataset release</td><td>End of December 2026, subject to confirmation</td></tr>
+
+                        <tr><td>Registration (initial submission in HotCRP), required to get access to the repository and the data</td><td>Until {{site.data.dates.grand_challenge_registration.current}}</td></tr>
+
+                        <tr><td>Optional artifact pre-check: request</td><td>23 March 2027</td></tr>
+
+                        <tr><td>Optional artifact pre-check: feedback to authors</td><td>30 March 2027</td></tr>
+
+                        <tr><td>Paper and repository submission</td><td>{{site.data.dates.grand_challenge_submission.current}}</td></tr>
+
+                        <tr><td>Acceptance and artifact evaluation decisions</td><td>{{site.data.dates.grand_challenge_author_notification.current}}</td></tr>
+
+                        <tr><td>Camera-ready submission</td><td>{{site.data.dates.grand_challenge_camera_ready.current}}</td></tr>
+
+                        <tr><td>Conference</td><td>29 June – 1 July 2027, University of Galway, Ireland</td></tr>
+
+                        </tbody>
+                        </table>
                         </div>
+
+                        <p>All deadlines are 23:59 AoE. The camera-ready deadline is the same as for the research track. In the optional artifact pre-check, teams may ask the organizers to run their current solution on the reference machine and receive feedback on whether it builds, runs and produces correct answers, so they can fix problems before the submission deadline. The pre-check does not affect the evaluation of the final submission.</p>
+
+                        <h2>Grand Challenge Co-Chairs</h2>
+
+                        <ul class="nested-list">
+
+                            <li>Vincenzo Gulisano (<a href="mailto:vincenzo.gulisano@chalmers.se">vincenzo.gulisano@chalmers.se</a>), Chalmers University of Technology</li>
+
+                            <li>Daniele Dell’Aglio (<a href="mailto:dade@cs.aau.dk">dade@cs.aau.dk</a>), Aalborg University</li>
+
+                            <li>Luca De Martini (<a href="mailto:luca.demartini@polimi.it">luca.demartini@polimi.it</a>), Politecnico di Milano</li>
+
+                            <li>Alessandro Margara (<a href="mailto:alessandro.margara@polimi.it">alessandro.margara@polimi.it</a>), Politecnico di Milano</li>
+
+                        </ul>
+
+                        <h2>ACM Policies</h2>
+                        {% include acm-publication-statements.html %}
                     </div>
                 </div>
                 {% include side.html %}
