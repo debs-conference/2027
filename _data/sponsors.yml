@@ -11,9 +11,9 @@ gold_sponsors:
     link: https://sigsoft.org
     logo: img/clients/sigsoft_logo.png
     sidebar: false
-  - name: Data Science Institute
-    link: https://universityofgalway.ie/dsi/
-    logo: img/clients/dsi_logo.png
+  - name: Institute for Data and AI Research
+    link: https://www.universityofgalway.ie/idair/
+    logo: img/clients/institute_for_data_and_ai_research_cover.jpeg
     sidebar: false
   - name: University of Galway
     link: https://www.universityofgalway.ie/
