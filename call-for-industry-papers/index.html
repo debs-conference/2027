@@ -10,7 +10,6 @@
 </head>
 
 <body>
-
     {% include header.html %}
     {% include slider-regular-page.html title="CALL FOR INDUSTRY AND APPLICATION PAPERS" %}
 
@@ -19,259 +18,75 @@
             <div class="row">
                 <div class="col-md-8 col-sm-12">
                     <div class="block">
-                        <h1>Call for Industry and Application papers</h1>
-                        TBC
-                        <!-- <div> -->
-
-                        <!--     <h1>News and Highlights</h1> -->
-
-                        <!--     <p> -->
-                        <!--         <li><b>Note:</b>The deadline for the paper notification for the Industry track have been extended to the 27th of April!</li> -->
-                        <!--         <li><b>Note:</b>The deadline for the paper submission for the Industry track have been extended to the 6th of April!</li> -->
-                        <!--         <li>Clarification on ACM Auxiliary Materials is available <a class="text-left" -->
-                        <!--             href="/acm-auxiliary-materials/">here</a>.</li> -->
-                        <!--         <li>Information on ACM Artifacts Badges is available <a class="text-left" -->
-                        <!--                 href="/acm-artifacts/">here</a>.</li> -->
-                        <!--     </p> -->
-
-                        <!-- </div> -->
-                        <!-- <div>
-                            <h1>Objective and Scope</h1>
-
-                            <p>
-                                The DEBS 2027 Industry and Application Track
-                                invites submissions on innovative design,
-                                development, or deployment of event-based and
-                                distributed systems and applications.
-                                Contributions will be reviewed by researchers
-                                and industry practitioners working in
-                                distributed and event-based computing.
-                            </p>
-                                An important goal of DEBS is to enrich and
-                                cultivate cooperation and exchange between
-                                researchers and practitioners who work on
-                                distributed and event-based systems. Such
-                                interactions help practitioners to become aware
-                                of leading-edge research that can address issues
-                                and problems in commercial systems, while also
-                                allowing researchers to learn more about details
-                                and concerns with event-based and distributed
-                                applications and systems that arise in
-                                commercial implementations and deployments.
-                            <p>
-
-                            </p>
-
-                            <p>
-                                Submissions should present novel work and
-                                experiences related to distributed and
-                                event-based systems with a particular focus on
-                                industrial systems and applied research.
-                                Relevant topics include, but are not limited to,
-                                the following:
-                            </p>
-
-                            <ul>
-                            <li>TBA</li> -->
-                            <!-- <li>Use cases and experiences (e.g., in smart cities, smart IoT, CPS, Cloud/Fog/Edge, etc);</li>
-                            <li>Deployment and operation of distributed and event-based systems and applications;</li>
-                            <li>Models, architectures, and paradigms in distributed and event-based systems;</li>
-                            <li>Cloud and edge-based approaches, including serverless and hybrid/multi-cloud;</li>
-                            <li>Distributed systems trade-offs for event-based applications;</li>
-                            <li>Experiences with load management, fault tolerance, and reconfiguration;</li>
-                            <li>Security and consistency issues;</li>
-                            <li>Systems and approaches for event data management and stream fusion;</li>
-                            <li>Programming languages and DSLs;</li>
-                            <li>Testing and benchmarking of real-world event processing systems and applications;</li>
-                            <li>Event processing for training machine learning models, stream analytics, or online-learning;</li>
-                            <li>Inferencing of machine learning models from event streams and edge AI;</li>
-                            <li>Integrating machine learning operations into (distributed) event processing systems;</li>
-                            <li>Experiences with stream processing on heterogeneous and reconfigurable hardware;</li>
-                            <li>HTAP (Hybrid Transactional/Analytical Processing) systems and real-time analytics on transactional data;</li>
-                            <li>Stream-to-warehouse integration and unified batch and stream processing;</li>
-                            <li>LLM-powered event processing, CEP rule generation, and real-time RAG on streams;</li>
-                            <li>Federated learning on distributed event streams and federated edge event processing;</li>
-                            <li>Digital twins in manufacturing, smart cities, and cyber-physical systems;</li>
-                            <li>Energy-efficient stream processing, carbon-aware scheduling, and green computing;</li>
-                            <li>Event-driven serverless at the edge and cold start mitigation;</li>
-                            <li>Delta Lake, Apache Iceberg, and Apache Hudi integration for streaming analytics.</li> -->
-                            <!-- </ul>
-
-
-
-                            <p>
-                                Finally, as DEBS 2027 places emphasis on
-                                reproducibility, we also encourage authors of
-                                Industry and Application papers to make
-                                available all data used for empirical
-                                evaluation, the related software as well as
-                                clear instructions for reproducing the presented
-                                experiments, as a form of supplementary
-                                material. The reviewers will be encouraged to
-                                consider this material.
-                            </p>
-                        </div> -->
-
-                        <!-- <div>
-                            <h1>Important Dates</h1>
-                            <p style="font-size: 12px">Deadlines expire at 11:59pm AoE.</p>
-
-                            <ul>
-                            <li>
-                                Industry paper submission:
-                                <b>
-                                    {% if site.data.dates.industry_submission.old!=""%}
-                                    <del>{{site.data.dates.industry_submission.old}}</del>
-                                    {% endif %}
-                                    {% if site.data.dates.industry_submission.current %}
-                                    {{site.data.dates.industry_submission.current}}
-                                    {% else %}
-                                    TBA
-                                    {% endif %}
-                                </b>
-                            </li>
-
-                            <li>
-                                Industry paper notification:
-                                <b>
-                                    {% if site.data.dates.industry_author_notification.old!="" %}
-                                    <del>{{site.data.dates.industry_author_notification.old}}</del>
-                                    {% endif %}
-                                    {% if site.data.dates.industry_author_notification.current %}
-                                    {{site.data.dates.industry_author_notification.current}}
-                                    {% else %}
-                                    TBA
-                                    {% endif %}
-                                </b>
-                            </li>
-
-                            <li>
-                                Camera ready deadline:
-                                <b>
-                                    {% if site.data.dates.camera_ready.old!="" %}
-                                    <del>{{site.data.dates.camera_ready.old}}</del>
-                                    {% endif %}
-                                    {% if site.data.dates.camera_ready.current %}
-                                    {{site.data.dates.camera_ready.current}}
-                                    {% else %}
-                                    TBA
-                                    {% endif %}
-                                </b>
-                            </li>
-
-                            <li>
-                                Conference:
-                                <b>
-                                    {% if site.data.dates.conference_dates %}
-                                    {{site.data.dates.conference_dates}}
-                                    {% else %}
-                                    TBA
-                                    {% endif %}
-                                </b>
-                            </li>
-                            </ul>
-                        </div>
-
-                        <div> -->
-                            <!-- <h1>Industry and Application chairs</h1>
-                            <ul>
-                            {% for chair in site.data.chairs.industry_chairs %}
-                            <li>{{ chair.firstname }} {{ chair.lastname }}, {{ chair.institution }}</li>
-                            {% endfor %}
-                            </ul>
-                        </div>
-
-                        <div>
-                            <h1>Submissions</h1>
-                            <p>
-                                Industry and Applications Track papers should
-                                cover some novel use or development of
-                                event-based applications or distributed systems,
-                                with an industry theme, and must be no longer
-                                than 12 pages. We also welcome short papers no
-                                longer than 6 pages. Each submission must be
-                                original, unpublished and cannot be under review
-                                for another publishing forum during the time it
-                                is under submission to DEBS 2026.
-                            </p>
-                            <p>
-                                For information about Auxiliary Materials, please check <a class="text-left"
-                                href="/acm-auxiliary-materials/">here</a>.
-                            </p>
-
-                            <p>
-                               Submissions to the Industry and Application track
-                               will be evaluated by the Industry and Application
-                               Program Committee. This track will use a
-                               single-blind process, unlike the double-blind
-                               reviews in the Research Track, so information
-                               about the authors and their affiliations should
-                               be present in all submissions.
-                            </p>
-
-                            <p>
-                                Submitted papers are required to adhere to the
-                                two-column "sigconf" ACM conference proceeding
-                                style. Templates and examples in LaTeX and
-                                various versions of Microsoft Word are available
-                                for download from the ACM Primary Article
-                                Template page.
-                            </p>
-
-                            <p>
-                                This year's edition will place ACM Artifacts
-                                Available badges on papers that make their
-                                artifacts available according to ACM's rules.
-                            </p>
-
-                            <p>
-                              Papers in pdf format may be submitted via
-                              <a href="https://cmt3.research.microsoft.com/DEBS2026/Track/2/Submission/Create">Microsoft
-                              CMT.</a>
-                            </p>
-
-                            <p>
-                                The authors of accepted papers will be given a
-                                choice between different copyright agreements,
-                                according to the recent changes in the ACM
-                                policy. The options will include opportunities
-                                for open access as well as the traditional ACM
-                                copyright agreement.
-                            </p>
-                        </div> -->
-
-                        <!-- <div>
-                            <h2>ACM Policies</h2>
-                            <p>
-                                By submitting your article to an ACM Publication, you are hereby acknowledging that you
-                                and your co-authors are subject to all <a
-                                    href="https://www.acm.org/publications/policies">ACM Publications Policies</a>,
-                                including ACM's new <a
-                                    href="https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects">Publications
-                                    Policy on Research Involving Human Participants and Subjects</a>. Alleged violations
-                                of this policy or any ACM Publications Policy will be investigated by ACM and may result
-                                in a full retraction of your paper, in addition to other potential penalties, as per ACM
-                                Publications Policy.
-                            </p>
-                            <p class="justfy">
-                                Please ensure that you and your co-authors obtain an <a
-                                    href="https://orcid.org/register">ORCID ID</a>, so you can complete the publishing
-                                process for your accepted paper. ACM has been involved in ORCID from the start and we
-                                have recently made a <a
-                                    href="https://authors.acm.org/author-resources/orcid-faqs">commitment to collect
-                                    ORCID IDs from all of our published authors</a>. We are committed to improve author
-                                discoverability, ensure proper attribution and contribute to ongoing community efforts
-                                around name normalization; your ORCID ID will help in these efforts.
-                            </p>
-                        </div> -->
+                        <h1>Call for Industry and Application Papers</h1>
+                        <h2>Objective and Scope</h2>
+                        <p>The DEBS 2027 Industry and Application Track invites submissions on innovative design, development, or deployment of event-based and distributed systems and applications. DEBS 2027, the 21st ACM International Conference on Distributed and Event-Based Systems, takes place June 29 – July 1, 2027 at the University of Galway, Ireland. Contributions will be reviewed by researchers and industry practitioners working in distributed and event-based computing.</p>
+                        <p>An important goal of DEBS is to enrich and cultivate cooperation and exchange between researchers and practitioners who work on distributed and event-based systems. Such interactions help practitioners to become aware of leading-edge research that can address issues and problems in commercial systems, while also allowing researchers to learn more about details and concerns with event-based and distributed applications and systems that arise in commercial implementations and deployments.</p>
+                        <p>This year the track places special emphasis on the convergence of event-driven systems with <b>agentic AI, large language models, and generative AI</b>. Autonomous agents are, at their core, distributed systems that perceive events, reason, and act; they raise classic DEBS questions of ordering, consistency, fault tolerance, latency, observability, and scale. We particularly welcome industrial experience reports on running such systems in production.</p>
+                        <p>Submissions should present novel work and experiences related to distributed and event-based systems with a particular focus on industrial systems and applied research. Relevant topics include, but are not limited to, the following:</p>
+                        <ul class="nested-list">
+                            <li>Industrial applications, use cases, and experience reports of distributed and event-based systems (e.g., smart cities, IoT, CPS, manufacturing, aerospace, automotive, energy, finance, telecom, healthcare)</li>
+                            <li>Models, architectures, paradigms, programming languages, and DSLs for distributed and event-based systems</li>
+                            <li>Deployment and operation across cloud, fog, and edge, including serverless, hybrid/multi-cloud, event-driven serverless at the edge, and cold-start mitigation</li>
+                            <li>Distributed systems trade-offs, load management, fault tolerance, reconfiguration, consistency, and security</li>
+                            <li>Event data management and stream fusion, HTAP, unified batch/stream and stream-to-warehouse processing, open table formats (Iceberg, Delta Lake, Hudi, Paimon), and AI-native lakehouses and data mesh</li>
+                            <li>Stream processing on heterogeneous and reconfigurable hardware (GPUs, FPGAs, NPUs, SmartNICs), AI cluster networking, and scheduling of mixed AI and streaming workloads</li>
+                            <li>Machine learning on event streams: training, online learning, stream analytics, inference, edge AI, federated learning, and MLOps</li>
+                            <li>Event-driven architectures for agentic AI: multi-agent coordination, orchestration and choreography, durable and event-sourced agent workflows, proactive event-triggered agents, coding, computer-use and research agents, and human-in-the-loop control</li>
+                            <li>Agent interoperability and memory: MCP, A2A and related protocols, agent registries and meshes, and agent memory and shared context as distributed state</li>
+                            <li>Reliability and correctness of agentic systems: exactly-once and idempotent tool calls, compensation and rollback, causality and replay, backpressure and cost control, graceful degradation, guardrails, and runtime verification</li>
+                            <li>LLM serving as a distributed system: distributed and disaggregated inference, KV-cache and prompt caching, batching and speculative decoding, MoE serving, model routing and gateways, autoscaling and serverless inference, and reasoning-time compute</li>
+                            <li>Small language models and on-device generative AI: model compression, edge–cloud collaborative inference, offline agents, TinyML, event cameras, and neuromorphic computing</li>
+                            <li>Real-time retrieval and context engineering: streaming RAG, GraphRAG and temporal knowledge graphs built from event streams, vector databases with streaming updates, and CDC-driven embedding pipelines</li>
+                            <li>Generative AI for stream processing: LLM-powered CEP rule generation, natural language to streaming queries and pipelines, AI-assisted optimization, self-tuning and self-healing systems, and synthetic event data</li>
+                            <li>Foundation models for time series, event sequences, logs, and multimodal streams; AIOps and root-cause analysis on telemetry</li>
+                            <li>AgentOps and LLMOps: tracing and observability, online evaluation and LLM-as-a-judge, continuous fine-tuning and reinforcement learning from production feedback, versioning, lineage, and cost accounting</li>
+                            <li>Security, privacy, and governance of AI on event streams: prompt injection and tool poisoning, agent identity and least privilege, sandboxing and confidential computing, privacy-preserving analytics, auditability and provenance, regulatory compliance (e.g., EU AI Act, ISO/IEC 42001), sovereign AI, and assurance of AI in safety-critical systems</li>
+                            <li>Physical AI and digital twins: embodied agents and robotics, vision-language-action and world models, human–robot collaboration, AI-enabled digital twins, and predictive maintenance</li>
+                            <li>Sustainability and economics: energy-efficient stream processing, carbon-aware scheduling, and the cost and footprint of AI workloads</li>
+                            <li>Testing, benchmarking, production workload traces, and reproducible evaluation of event processing, LLM, and agentic systems</li>
+                        </ul>
+                        <h2>Reproducibility and Authorship</h2>
+                        <p>
+                            DEBS 2027 promotes research reproducibility: authors of papers submitted
+                            to the Industry Track are encouraged to make their artifacts available.
+                            The reviewers will be encouraged to consider this supplementary material.
+                            The ACM Artifacts Available badge will be placed on accepted papers that
+                            make their artifacts available according to ACM’s rules
+                            (<a href="https://www.acm.org/publications/policies/artifact-review-and-badging-current">
+                                https://www.acm.org/publications/policies/artifact-review-and-badging-current
+                            </a>).
+                        </p>
+                        <h2>Important Dates</h2>
+                        <p>Deadlines expire at 11:59pm AoE.</p>
+                        <ul class="nested-list">
+                            <li>Industry paper submission: <b>{{site.data.dates.industry_submission.current}}</b></li>
+                            <li>Industry paper notification: <b>{{site.data.dates.industry_author_notification.current}}</b></li>
+                            <li>Camera ready deadline: <b>{{site.data.dates.industry_camera_ready.current}}</b></li>
+                            <li>Conference: <b>June 29th - July 1st, 2027</b> </li>
+                        </ul>
+                        <h2>Industry and Application chairs</h2>
+                        <ul class="nested-list">
+                            <li>Piyush Yadav, Collins Aerospace, Ireland</li>
+                            <li>Josiane Xavier Parreira, Siemens AG Austria, Austria</li>
+                        </ul>
+                        <h2>Submissions</h2>
+                        <p>Industry and Applications Track papers should cover some novel use or development of event-based applications or distributed systems, with an industry theme, and must be no longer than 12 pages. We also welcome short papers no longer than 6 pages. Each submission must be original, unpublished and cannot be under review for another publishing forum during the time it is under submission to DEBS 2027.</p>
+                        <p>For information about Auxiliary Materials, please check <a href="https://2027.debs.org/acm-auxiliary-materials/">here</a>.</p>
+                        <p>Submissions to the Industry and Application track will be evaluated by the Industry and Application Program Committee. This track will use a single-blind process, unlike the double-blind reviews in the Research Track, so information about the authors and their affiliations should be present in all submissions.</p>
+                        <p>Submitted papers are required to adhere to the two-column &quot;sigconf&quot; ACM conference proceeding style. Templates and examples in LaTeX and various versions of Microsoft Word are available for download from the <a href="https://www.acm.org/publications/proceedings-template">ACM Primary Article Template page</a>.</p>
+                        <p>Papers in pdf format may be submitted via HotCRP at <a href="https://debs27.hotcrp.com/">https://debs27.hotcrp.com</a>. </p>
+                        <p>The authors of accepted papers will be given a choice between different copyright agreements, according to the recent changes in the ACM policy. The options will include opportunities for open access as well as the traditional ACM copyright agreement.</p>
+                        <h2>ACM Policies</h2>
+                        {% include acm-publication-statements.html %}
+                        <p>Regarding <a href="https://www.acm.org/publications/policies/new-acm-policy-on-authorship">ACM Policy on Authorship</a>, which also provides policies on the use of generative AI tools in preparing manuscripts, please check the <a href="https://www.acm.org/publications/policies/frequently-asked-questions">frequently asked questions page</a>.</p>
                     </div>
                 </div>
-
                 {% include side.html %}
             </div>
+        </div>
     </section>
 
     {% include footer.html %}
 </body>
-
 </html>
