@@ -56,10 +56,10 @@ pc_members_research:
       institution: University of Otago
     - firstname: Luiz
       lastname: Bittencourt
-      institution: University of Campinas, Brazil
+      institution: University of Campinas
     - firstname: Kaiwen
       lastname: Zhang
-      institution: École de technologie superieure
+      institution: École de technologie supérieure
     - firstname: Alessandro
       lastname: Margara
       institution: Politecnico di Milano
@@ -74,7 +74,7 @@ pc_members_research:
       institution: Tor Vergata University of Rome
     - firstname: Ariane
       lastname: Ziehn
-      institution: TU Berlin/ BIFOLD
+      institution: TU Berlin
     - firstname: Sebastian
       lastname: Michel
       institution: RPTU Kaiserslautern-Landau
@@ -92,10 +92,10 @@ pc_members_research:
       institution: Huazhong University of Science and Technology
     - firstname: Shadi
       lastname: Ibrahim
-      institution: Inria, France
+      institution: Inria
     - firstname: Marina
       lastname: Papatriantafilou
-      institution: Chalmers Un. of Technology and Gothenburg Un.
+      institution: Chalmers University of Technology
     - firstname: Boris
       lastname: Koldehofe
       institution: Philipps-Universität Marburg
@@ -107,13 +107,13 @@ pc_members_research:
       institution: Concordia University
     - firstname: Gabriele
       lastname: Mencagli
-      institution: University of Pisa, Italy
+      institution: University of Pisa
     - firstname: Matthias
       lastname: Weidlich
-      institution: Hasso Plattner Institute, University of Potsdam
+      institution: University of Potsdam
     - firstname: Gianpaolo
       lastname: Cugola
-      institution: Politecnico di Milano - DEIB
+      institution: Politecnico di Milano
     - firstname: Vana
       lastname: Kalogeraki
       institution: Athens University of Economics and Business
