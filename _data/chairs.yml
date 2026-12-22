@@ -24,7 +24,102 @@ pc_chairs:
 
 # Displayed as Members in Program committee page in committee
 pc_members_research:
-    - firstname: TBC
+    - firstname: Gabriele
+      lastname: Russo Russo
+      institution: Tor Vergata University of Rome
+    - firstname: Riccardo
+      lastname: Tommasini
+      institution: INSA Lyon
+    - firstname: Mao
+      lastname: Yancan
+      institution: Huazhong University of Science and Technology
+    - firstname: Pieter
+      lastname: Bonte
+      institution: KU Leuven
+    - firstname: Thomas
+      lastname: Plagemann
+      institution: University of Oslo
+    - firstname: Matteo
+      lastname: Nardelli
+      institution: Bank of Italy
+    - firstname: Vincenzo Massimiliano
+      lastname: Gulisano
+      institution: Chalmers University of Technology
+    - firstname: Vania
+      lastname: Marangozova
+      institution: Université Grenoble Alpes
+    - firstname: Jacopo
+      lastname: Tagliabue
+      institution: Bauplan Labs
+    - firstname: David
+      lastname: Eyers
+      institution: University of Otago
+    - firstname: Luiz
+      lastname: Bittencourt
+      institution: University of Campinas, Brazil
+    - firstname: Kaiwen
+      lastname: Zhang
+      institution: École de technologie superieure
+    - firstname: Alessandro
+      lastname: Margara
+      institution: Politecnico di Milano
+    - firstname: Pedro
+      lastname: Garcia Lopez
+      institution: Universitat Rovira i Virgili
+    - firstname: Paris
+      lastname: Carbone
+      institution: KTH Royal Institute of Technology
+    - firstname: Valeria
+      lastname: Cardellini
+      institution: Tor Vergata University of Rome
+    - firstname: Ariane
+      lastname: Ziehn
+      institution: TU Berlin/ BIFOLD
+    - firstname: Sebastian
+      lastname: Michel
+      institution: RPTU Kaiserslautern-Landau
+    - firstname: Sukanya
+      lastname: Bhowmik
+      institution: University of Potsdam
+    - firstname: Kostas
+      lastname: Magoutis
+      institution: University of Crete
+    - firstname: Eiko
+      lastname: Yoneki
+      institution: University of Cambridge
+    - firstname: Shuhao
+      lastname: Zhang
+      institution: Huazhong University of Science and Technology
+    - firstname: Shadi
+      lastname: Ibrahim
+      institution: Inria, France
+    - firstname: Marina
+      lastname: Papatriantafilou
+      institution: Chalmers Un. of Technology and Gothenburg Un.
+    - firstname: Boris
+      lastname: Koldehofe
+      institution: Philipps-Universität Marburg
+    - firstname: Aniruddha
+      lastname: Gokhale
+      institution: Vanderbilt University
+    - firstname: Gengrui
+      lastname: Zhang
+      institution: Concordia University
+    - firstname: Gabriele
+      lastname: Mencagli
+      institution: University of Pisa, Italy
+    - firstname: Matthias
+      lastname: Weidlich
+      institution: Hasso Plattner Institute, University of Potsdam
+    - firstname: Gianpaolo
+      lastname: Cugola
+      institution: Politecnico di Milano - DEIB
+    - firstname: Vana
+      lastname: Kalogeraki
+      institution: Athens University of Economics and Business
+    - firstname: Stefan
+      lastname: Schulte
+      institution: TU Berlin
     #   lastname: Margara
     #   institution: Politecnico di Milano
     # - firstname: Aniruddha
