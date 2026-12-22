@@ -74,7 +74,7 @@ pc_members_research:
       institution: Tor Vergata University of Rome
     - firstname: Ariane
       lastname: Ziehn
-      institution: TU Berlin
+      institution: TU Berlin, BIFOLD
     - firstname: Sebastian
       lastname: Michel
       institution: RPTU Kaiserslautern-Landau
@@ -95,7 +95,7 @@ pc_members_research:
       institution: Inria
     - firstname: Marina
       lastname: Papatriantafilou
-      institution: Chalmers University of Technology
+      institution: Chalmers University of Technology, University of Gothenburg
     - firstname: Boris
       lastname: Koldehofe
       institution: Philipps-Universität Marburg
@@ -110,10 +110,10 @@ pc_members_research:
       institution: University of Pisa
     - firstname: Matthias
       lastname: Weidlich
-      institution: University of Potsdam
+      institution: Hasso Plattner Institute, University of Potsdam
     - firstname: Gianpaolo
       lastname: Cugola
-      institution: Politecnico di Milano
+      institution: Politecnico di Milano, DEIB
     - firstname: Vana
       lastname: Kalogeraki
       institution: Athens University of Economics and Business
